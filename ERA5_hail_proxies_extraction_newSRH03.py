@@ -5,7 +5,7 @@
 '''
     File name: ERA5_hail_proxies_extraction_newSRH03.py
     Author: Andreas Prein & Boris Blanc
-    E-mail: prein@ucar.edu bblanc@student.ethz.ch
+    E-mail: aprein@ethz.ch b.blanc@unsw.edu.au
     Date created: 23.08.2017
     Date last modified: 10.02.2023
 
