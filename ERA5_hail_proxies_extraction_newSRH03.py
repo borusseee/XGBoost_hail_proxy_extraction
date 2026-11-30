@@ -3,7 +3,7 @@
 
 
 '''
-    File name: MAIN-HailVar-extraction.py
+    File name: ERA5_hail_proxies_extraction_newSRH03.py
     Author: Andreas Prein & Boris Blanc
     E-mail: prein@ucar.edu bblanc@student.ethz.ch
     Date created: 23.08.2017
