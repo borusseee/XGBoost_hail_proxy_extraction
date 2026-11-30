@@ -3,9 +3,9 @@
 '''
     File name: create_annual_predictors_files.py
     Author: Andreas Prein & Boris Blanc
-    E-mail: prein@ucar.edu bblanc@student.ethz.ch
+    E-mail: aprein@ethz.ch b.blanc@unsw.edu.au
     Date created: 24.08.2017
-    Date last modified: 24.08.2017
+    Date last modified: 10.02.2023
 
     ##############################################################
     Purpos:
