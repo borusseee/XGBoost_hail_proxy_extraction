@@ -7,16 +7,6 @@
     E-mail: prein@ucar.edu bblanc@student.ethz.ch
     Date created: 23.08.2017
     Date last modified: 10.02.2023
-
-    ##############################################################
-    Purpos:
-
-    1) Reads in hourly ERA-5 data from RDA
-
-    2) Calculates variables that are related to large hail
-       development
-
-    3) Saves the variables to yearly files in NCDF format
     
     ##############################################################
     Purpose of modification:
@@ -84,8 +74,7 @@ from scipy import interpolate
 from shutil import copyfile
 import wrf
 from wrf import getvar, interpz3d
-import thermodynamics_p3
-from thermodynamics_p3 import Density, ThetaE, MixR2VaporPress, relhum, TempToDewpTemp, DewPoint
+
 from tqdm import tqdm
 from pdb import set_trace as stop
 from calendar import monthrange
