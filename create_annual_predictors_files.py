@@ -1,9 +1,9 @@
 #!/usr/bin/env python
 # coding: utf-8
 '''
-    File name: SyntheticHailModel.py
-    Author: Andreas Prein
-    E-mail: prein@ucar.edu
+    File name: create_annual_predictors_files.py
+    Author: Andreas Prein & Boris Blanc
+    E-mail: prein@ucar.edu bblanc@student.ethz.ch
     Date created: 24.08.2017
     Date last modified: 24.08.2017
 
