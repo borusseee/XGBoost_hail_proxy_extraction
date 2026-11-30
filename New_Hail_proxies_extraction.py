@@ -2,7 +2,7 @@
 # coding: utf-8
 
 '''
-    File name: MAIN-HailVar-extraction.py
+    File name: New_Hail_proxies_extraction.py
     Author: Andreas Prein & Boris Blanc
     E-mail: prein@ucar.edu bblanc@student.ethz.ch
     Date created: 23.08.2017
